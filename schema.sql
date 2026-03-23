@@ -2,6 +2,14 @@
 CREATE DATABASE IF NOT EXISTS bulletin_board CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE bulletin_board;
 
+-- DB User
+CREATE USER IF NOT EXISTS 'bb_user'@'localhost'
+  IDENTIFIED BY 'bb_pass_1234';
+
+GRANT ALL PRIVILEGES ON bulletin_board.* TO 'bb_user'@'localhost';
+
+FLUSH PRIVILEGES;
+
 -- Users table: store username + hashed password
 CREATE TABLE IF NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,

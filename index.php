@@ -8,8 +8,8 @@ session_start();
 // --- DB settings (edit for your environment) ---
 $dbHost = '127.0.0.1';
 $dbName = 'bulletin_board';
-$dbUser = 'root';
-$dbPass = '';
+$dbUser = 'bb_user';
+$dbPass = 'bb_pass_1234';
 $dbCharset = 'utf8mb4';
 
 $dsn = "mysql:host={$dbHost};dbname={$dbName};charset={$dbCharset}";
