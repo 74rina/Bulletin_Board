@@ -3,10 +3,10 @@ CREATE DATABASE IF NOT EXISTS bulletin_board CHARACTER SET utf8mb4 COLLATE utf8m
 USE bulletin_board;
 
 -- DB User
-CREATE USER IF NOT EXISTS 'bb_user'@'localhost'
+CREATE USER IF NOT EXISTS 'bb_user'@'127.0.0.1'
   IDENTIFIED BY 'bb_pass_1234';
 
-GRANT ALL PRIVILEGES ON bulletin_board.* TO 'bb_user'@'localhost';
+GRANT ALL PRIVILEGES ON bulletin_board.* TO 'bb_user'@'127.0.0.1';
 
 FLUSH PRIVILEGES;
 
